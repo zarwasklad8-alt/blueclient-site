@@ -1,0 +1,18 @@
+{
+  "name": "BlueClient",
+  "short_name": "BlueClient",
+  "description": "BlueClient — mod Fabric do Minecraft Java 1.21.11",
+  "lang": "pl",
+  "start_url": "./",
+  "display": "browser",
+  "background_color": "#071225",
+  "theme_color": "#071225",
+  "icons": [
+    {
+      "src": "assets/favicon.svg",
+      "sizes": "any",
+      "type": "image/svg+xml",
+      "purpose": "any"
+    }
+  ]
+}
